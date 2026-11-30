@@ -206,9 +206,9 @@ public class H2Config {
 
         /**
          * Sets max limit on number of continuations.
-         * <p>value zero represents no limit</p>
+         * <p>value {@link Integer#MAX_VALUE} represents no limit; zero rejects the first non-empty continuation</p>
          *
-         * @since 5,4
+         * @since 5.4
          */
         public Builder setMaxContinuations(final int maxContinuations) {
             Args.notNegative(maxContinuations, "Max continuations");
